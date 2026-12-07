@@ -9,19 +9,19 @@ hide:
 
 # Sara Pyky
 
-Opiskelen tieto- ja viestintätekniikan insinööriksi Datasta tekoälyyn -linjalla ja haen harjoittelupaikkaa pääkaupunkiseudulta kesälle tai syksylle 2027. Tähän portfolioon olen koonnut kokeiluja ja havaintoja datan, koneoppimisen ja tekoälyn parissa: mitä mallit tekevät hyvin ja missä ne menevät pieleen.
+Opiskelen tieto- ja viestintätekniikan insinööriksi Datasta tekoälyyn -linjalla ja haen harjoittelupaikkaa pääkaupunkiseudulta vuodelle 2027. Tähän portfolioon olen koonnut opintojeni varrelta projekteja ja kirjoituksia – näytteitä siitä, mitä olen saanut aikaan ja mitä olen matkan varrella pohtinut.
 
 </div>
 
 ## Minusta
 
-Minua kiinnostavat erityisesti koneoppiminen, tekoälyn käytännön hyödyntäminen ja niiden taustalla virtaava bensiini eli data. Myös tekoälyn eettiset ja tietoturvaan liittyvät kysymykset kiinnostavat minua.
+Minua kiinnostaa, miten tekoäly saadaan oikeasti hyödyksi – ja yhtä lailla se, milloin sitä ei edes tarvita. Kaiken taustalla virtaa bensiini nimeltä data, joten pidän sen käsittelyä ja feature engineeringiä yhtä tärkeinä kuin itse malleja. Lisäksi minua kiinnostavat tekoälyn eettiset ja tietoturvaan liittyvät kysymykset.
 
-Minun mielestäni parhaiten oppii, kun on sormet sopassa eli tekee itse. Projektien kautta olen päässyt kokeilemaan erilaisia koneoppimisen menetelmiä sekä työskentelemään niin datan valmistelun kuin feature engineeringin parissa.
+Olen utelias kuin kissa ja tykkään brainstormata. Opin parhaiten tekemällä: laitan sormet taikinaan, selvitän miksi se takertuu ja lisään tarvittaessa jauhoja. Etenen sitkeästi, mutta en laput silmillä – jos jokin ei toimi, vaihdan suuntaa, ja jos näen mahiksen, sanon sen ääneen, vaikka ajatus vaatisi vielä kierroksen tai pari.
 
-Ennen opintojani työskentelin kaksi vuotta kehitysvammaisten parissa eri yksiköissä, osan ajasta tiiminvetäjänä. Vastasin palavereista ja vuosikellon mukaisista tehtävistä, toteutin lääkehoitoa ja tein moniammatillista yhteistyötä. Sieltä mukanani kulkee tarkkuus, vastuunkanto ja taito toimia hyvin erilaisten ihmisten kanssa – ja ne ovat yllättävän lähellä sitä, mitä datatyö vaatii.
+Ennen opintojani työskentelin kaksi vuotta kehitysvammaisten parissa eri yksiköissä, osan ajasta tiiminvetäjänä. Vastasin palavereista ja vuosikellon mukaisista tehtävistä, toteutin lääkehoitoa ja tein moniammatillista yhteistyötä. Sieltä mukanani kulkevat tarkkuus, vastuunkanto ja taito toimia hyvin erilaisten ihmisten kanssa – yllättävän lähellä sitä, mitä datatyö vaatii.
 
-Olen utelias kuin kissa, tykkään brainstormata ja etenen sitkeästi – mutta en laput silmillä. Osaan tarkastella asioita kriittisesti ja vaihtaa suuntaa, jos jokin ei toimi. Jos en osaa jotakin, otan selvää. Jos näen mahiksen, sanon sen ääneen – vaikka ajatus vaatisikin vielä kierroksen tai pari. Missioni onkin oppia joka päivä jotain, mitä en tiennyt vielä eilen. Kunnianhimoinen tavoite siltä kantilta, että tämä ala tuntuu muuttuvan joka tiistai.
+Missioni on oppia joka päivä jotain, mitä en tiennyt vielä eilen – kunnianhimoinen tavoite alalla, joka tuntuu muuttuvan joka tiistai.
 
 <div class="profile-links" markdown>
 

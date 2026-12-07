@@ -10,19 +10,19 @@ hide:
 
 # Sara Pyky
 
-I'm studying Information and Communication Technology (BEng) with a specialisation in data and AI, and I'm looking for an internship in the Helsinki region for summer or autumn 2027. This portfolio collects my experiments with data, machine learning and AI: what models do well, and where they go wrong.
+I'm studying Information and Communication Technology (BEng) with a specialisation in data and AI, and I'm looking for an internship in the Helsinki region in 2027. This portfolio collects projects and writing from my studies – samples of what I've built and what I've been thinking about along the way.
 
 </div>
 
 ## About me
 
-I'm especially interested in machine learning, practical applications of AI, and the fuel that runs underneath them: data. I also care about the ethical and security questions that come with AI.
+I'm interested in how AI can be put to real use – and just as much in when it isn't needed at all. Data is the fuel that runs underneath everything, so I consider data preparation and feature engineering just as important as the models themselves. I also care about the ethical and security questions that come with AI.
 
-I learn best by doing. Through my projects I've tried out a range of machine learning methods and worked on data preparation and feature engineering.
+I'm curious as a cat and I love brainstorming. I learn best by doing: I get my hands in the dough, figure out why it sticks and add flour when needed. I'm persistent, but not blinkered – if something doesn't work, I change direction, and if I see an opportunity, I say it out loud, even if the idea still needs a round or two.
 
 Before my studies I spent two years working with people with intellectual disabilities across several units, part of that time as a team leader. I ran team meetings and kept the yearly schedule of recurring tasks on track, administered medication, and worked closely with other professionals. From that work I bring precision, responsibility and the ability to work with very different people – all surprisingly close to what data work demands.
 
-I'm curious as a cat, I enjoy brainstorming, and I'm persistent – but not blinkered. I look at things critically and change direction when something doesn't work. If I don't know something, I find out. If I see an opportunity, I say it out loud, even if the idea still needs a round or two. My mission is to learn something every day that I didn't know yesterday – ambitious in a field that seems to change every Tuesday.
+My mission is to learn something every day that I didn't know yesterday – ambitious in a field that seems to change every Tuesday.
 
 <div class="profile-links" markdown>
 
