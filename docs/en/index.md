@@ -38,7 +38,7 @@ My mission is to learn something every day that I didn't know yesterday – ambi
 
 ### Menomittari – where does the money go?
 
-I designed a full-stack app that compares your own spending between two periods, with financial data kept in the user's own browser. I built it together with a coding agent: I made the plans and rules and tested the work, the agent wrote the code.
+I designed a full-stack app that compares your own spending between two periods, with financial data kept in the user's own browser. I built it together with a coding agent: I decided what to build and why, and tested the work. The agent wrote the code and turned the plans into documents.
 
 <p class="card-tags">React · TypeScript · FastAPI · SQLite · IndexedDB · Docker · Vitest · pytest</p>
 

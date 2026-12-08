@@ -36,7 +36,7 @@ Missioni on oppia joka päivä jotain, mitä en tiennyt vielä eilen – kunnian
 
 ### Menomittari – mihin rahat menevät?
 
-Suunnittelin full stack -sovelluksen, joka vertaa omaa kulutusta kahden ajanjakson välillä. Talousdata pysyy käyttäjän selaimessa. Toteutin sen koodausagentin kanssa: minä tein suunnitelmat ja säännöt ja testasin työn, agentti kirjoitti koodin.
+Suunnittelin full stack -sovelluksen, joka vertaa omaa kulutusta kahden ajanjakson välillä. Talousdata pysyy käyttäjän selaimessa. Toteutin sen koodausagentin kanssa: minä päätin, mitä tehdään ja miksi, ja testasin työn. Agentti kirjoitti koodin ja kirjasi suunnitelmat dokumenteiksi.
 
 <p class="card-tags">React · TypeScript · FastAPI · SQLite · IndexedDB · Docker · Vitest · pytest</p>
 
